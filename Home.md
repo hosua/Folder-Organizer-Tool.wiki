@@ -1,7 +1,5 @@
 # Folder Organizer Tool - Made by Hoswoo/Hosua
-Welcome to the Folder-Organizer-Tool wiki! This tool is useful for managing folders with lots of files. I mainly made it to handle my large emulator ROM collection. Works on Windows/Linux. It can work on Mac, but you will have to run it via Python. 
-
-
+Welcome to the Folder-Organizer-Tool wiki! This tool is useful for managing folders with lots of files. I mainly made it to handle my large emulator ROM collection. Works on Windows/Linux. It can work on Mac, but you will have to run it via Python. You can find the guide to the latest version [here](https://github.com/hosua/Folder-Organizer-Tool/wiki/Current-Release-v0.9.0).
 
 
 # Disclaimer
@@ -31,3 +29,5 @@ Unalphabetize folders renamed to extract folders as it is a better description f
 6/17/2021 - Duplicate ROM grabber was grabbing more ROMs than it was supposed to. This has been fixed. Extract and Keep file functions now no longer grab folders. Weird case sensitivity issue that was present in 0.8.0 was also fixed. v0.8.1-beta
 
 6/25/2021 - GUI Added. More tags added to 'Extract extras'. 'Extract extras' now categorizes the extra ROMs into their own folders. v0.9.0-beta
+
+
