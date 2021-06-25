@@ -1,5 +1,7 @@
 ## Getting Started
 
+The instructions below are only required for versions before v0.9.0. If you installed the latest version, you should be able to open the program
+
 ### Windows Users
 
 If you are using Windows, the native command prompt will not properly display colors. If you don't care about the colors, a non-colored version of the program is provided. Just run the executable of the uncolored version and you should be good to go.
