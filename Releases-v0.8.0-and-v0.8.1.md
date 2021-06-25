@@ -3,7 +3,6 @@
 - [Changelog](#changelog)
 - [Disclaimer](#disclaimer)
 - [Current version (v0.8.1)](#current-version-v080)
-  - [Getting Started](#getting-started)
   - [1. Extract files containing](#1-extract-files-containing)
   - [2. Keep files containing](#2-keep-files-containing)
   - [3. Alphabetize Folders](#3-alphabetize-folders)
