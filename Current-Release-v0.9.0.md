@@ -1,3 +1,13 @@
+# Table of contents
+
+- [How to use the Folder Organizer GUI](#how-to-use-the-folder-organizer-gui)
+  - [Extract files containing](#extract-files-containing)
+  - [Keep files containing](#keep-files-containing)
+  - [Alphabetize Folders](#alphabetize-folders)
+  - [Extract all folders in the directory](#extract-all-folders-in-the-directory)
+  - [Extract duplicates](#extract-duplicates)
+  - [Extract extras](#extract-extras)
+
 # How to use the Folder Organizer GUI
 When you first open the program, enter the directory you wish to organize. You can either copy & paste it directly into the text box or click browse and navigate to it. 
 
@@ -35,6 +45,7 @@ Now I will have kept any ROMs that had "(USA" in their name, and any other ROMs 
 This function takes a number as an argument and sorts your files into alphabetically named folders where the argument determines how many letters each folder will have. So if I enter 4 as an argument, my folders will be named 'ABCD', 'EFGH', etc.
 
 In this demonstration, I will use 5.
+
 ![6](https://i.imgur.com/CaVBuKV.png)
 
 Now all the files will be sorted into alphabetical folders.
