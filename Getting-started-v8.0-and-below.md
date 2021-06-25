@@ -1,6 +1,6 @@
 ## Getting Started
 
-The instructions below are only required for versions before v0.9.0. If you installed the latest version, you should be able to open the program
+The instructions below are only required for versions before v0.9.0. If you installed the latest version you can ignore everything else here. You should be able to open the program out-of-the-box.
 
 ### Windows Users
 
