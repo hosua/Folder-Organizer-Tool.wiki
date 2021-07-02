@@ -79,7 +79,7 @@ Now all duplicate titles will be in their own folder.
 
 ## Extract extras
 
-This function will get all ROMs tagged as betas, demos, aftermarkets, unlicensed, prototypes, BIOS files, etc., and move them into their own folder. Since most people consider these ROMs as clutter, I figured bundling these tags into one function would be useful. You will not need to enter an argument for this function either. (Currently, this isn't working 100%. It's not causing any major errors, but it's not grabbing all tags for some reason)
+This function will get all ROMs tagged as betas, demos, aftermarkets, unlicensed, prototypes, BIOS files, etc., and move them into their own folder. Since most people consider these ROMs as clutter, I figured bundling these tags into one function would be useful. You will not need to enter an argument for this function either. 
 
 ![12](https://i.imgur.com/O7NiCnZ.png)
 
@@ -87,7 +87,7 @@ Now all the files will be organized into their own folders in the 'Extras' folde
 
 ![13](https://i.imgur.com/GCn2rbj.png)
 
-In my case, it missed (Unl) ROMs and (Aftermarket) ROMs for some reason so I still need to iron out a few things.
+Now all "extra" ROMs will be in a folder named "Extras" in their respective categories. If a ROM fits into more than one category, it will simply be placed into the first category that it fits into. It will not be duplicated.
 
 
 
