@@ -9,7 +9,7 @@
   - [Extract extras](#extract-extras)
 
 # How to use the Folder Organizer GUI
-When you first open the program, enter the directory you wish to organize. You can either copy & paste it directly into the text box or click browse and navigate to it. 
+When you first open the program, enter the directory you wish to organize on the left side of the window. You can either copy & paste it directly into the text box or click browse and navigate to it. 
 
 ![0](https://i.imgur.com/JsyqLRI.png)
 
