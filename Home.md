@@ -1,5 +1,5 @@
 # Folder Organizer Tool - Made by Hoswoo/Hosua
-Welcome to the Folder-Organizer-Tool wiki! This tool is useful for managing folders with lots of files. I mainly made it to handle my large emulator ROM collection. Works on Windows/Linux. It can work on Mac, but you will have to run it via Python. You can find the guide to the latest version [here](https://github.com/hosua/Folder-Organizer-Tool/wiki/Current-Release-v0.9.0).
+Welcome to the Folder-Organizer-Tool wiki! This tool is useful for managing folders with lots of files. I mainly made it to handle my large emulator ROM collection. Works on Windows/Linux. It can work on Mac, but you will have to run it via Python. You can find the guide to the latest version [here](https://github.com/hosua/Folder-Organizer-Tool/wiki/Current-Release-v0.9.0-and-above). You can find also find this in the table of contents on the right.
 
 
 # Disclaimer
