@@ -1,6 +1,7 @@
 # Table of contents
 
-- [How to use the Folder Organizer GUI](#how-to-use-the-folder-organizer-gui)
+- [Getting started](#getting-started)
+- [Functions](#functions)
   - [Extract files containing](#extract-files-containing)
   - [Keep files containing](#keep-files-containing)
   - [Alphabetize Folders](#alphabetize-folders)
@@ -8,14 +9,16 @@
   - [Extract duplicates](#extract-duplicates)
   - [Extract extras](#extract-extras)
 
-# How to use the Folder Organizer GUI
+# Getting started
 When you first open the program, enter the directory you wish to organize on the left side of the window. You can either copy & paste it directly into the text box or click browse and navigate to it. 
 
 ![0](https://i.imgur.com/JsyqLRI.png)
 
-After that, on the right-hand side of the window, you will see a drop-down box that lets you select a function. Here is a quick rundown of what they all do.
+After that, on the right-hand side of the window, you will see a drop-down box that lets you select a function. 
 
 ![1](https://i.imgur.com/CPr3n3E.png)
+
+# Functions
 
 Note: Some functions require you to enter an argument (text box right below the drop-down box), while some do not. Make sure you understand what each one does so you can use them properly.
 
