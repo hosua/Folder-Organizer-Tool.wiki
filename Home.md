@@ -30,6 +30,6 @@ Unalphabetize folders renamed to extract folders as it is a better description f
 
 6/25/2021 - GUI Added. More tags added to 'Extract extras'. 'Extract extras' now categorizes the extra ROMs into their own folders. v0.9.0-beta
 
-7/02/2021 - Quit button was added. The program now remembers the previous window size (only if you use the quit button). Exception handling implemented (will now ask what you want to do if a duplicate file is detected). "Extract extras" was not working 100% properly before, this was fixed. 
+7/02/2021 - Quit button was added. The program now remembers the previous window size (only if you use the quit button). Exception handling implemented (will now ask what you want to do if a duplicate file is detected). "Extract extras" was not working 100% properly before, this was fixed. v0.9.1-beta
 
 
