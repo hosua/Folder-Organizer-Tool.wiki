@@ -87,7 +87,7 @@ Now all the files will be organized into their own folders in the 'Extras' folde
 
 ![13](https://i.imgur.com/GCn2rbj.png)
 
-Now all "extra" ROMs will be in a folder named "Extras" in their respective categories. If a ROM fits into more than one category, it will simply be placed into the first category that it fits into. It will not be duplicated.
+In the extras folder, you will find all the ROMs organized into their respective categories. If a ROM fits into multiple, it will be placed into the first category that it fits into. It will not be duplicated.
 
 
 
